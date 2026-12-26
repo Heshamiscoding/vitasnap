@@ -1,12 +1,38 @@
+<div align="center">
+
+<img src="docs/logo.svg" alt="VitaSnap logo" width="96">
+
 # VitaSnap
 
-See your PS Vita screenshots, camera photos and videos on your phone or computer.
-VitaSnap runs on the Vita and shows them as a web page over your own Wi-Fi.
+**Your PS Vita photos and videos, on your phone or computer. Over your own Wi-Fi.**
+
 No phone app, no cable, no account, and nothing goes through the internet.
 
-<img src="docs/phone.png" alt="VitaSnap on a phone: the gallery, and one photo opened" width="600">
+### [⬇ Download for PS Vita](../../releases/latest/download/vitasnap.vpk)
 
-<img src="docs/computer.png" alt="VitaSnap on a computer" width="600">
+[Watch the demo](#watch-it-work) · [Install](#install) · [Security](SECURITY.md)
+
+</div>
+
+## Watch it work
+
+<div align="center">
+
+<a href="../../releases/latest/download/VitaSnap-demo.mp4"><img src="docs/video.png" alt="Play the 45-second demo video" width="760"></a>
+
+<sub>45 seconds, no sound</sub>
+
+</div>
+
+## Screenshots
+
+<div align="center">
+
+<img src="docs/phone.png" alt="VitaSnap on a phone: the gallery, and one photo opened" width="480">
+
+<img src="docs/computer.png" alt="VitaSnap on a computer" width="760">
+
+</div>
 
 ## What you get
 - A gallery sorted by date, with **All**, **Photos** and **Videos** tabs.
@@ -22,7 +48,7 @@ No phone app, no cable, no account, and nothing goes through the internet.
 - The Vita and your phone or computer on the same home Wi-Fi.
 
 ## Install
-1. Copy `vitasnap.vpk` to the Vita, for example with VitaShell's FTP or USB mode.
+1. [Download `vitasnap.vpk`](../../releases/latest/download/vitasnap.vpk) and copy it to the Vita, for example with VitaShell's FTP or USB mode.
 2. In VitaShell, open the file and install it.
 
 ## Use
