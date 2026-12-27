@@ -77,5 +77,11 @@ cmake --build build
 The result is `build/vitasnap.vpk`.
 
 ## Credits and licence
-`third_party/debugScreen` comes from the VitaSDK samples. VitaSnap is released
-under the GPL-3.0 licence (see [LICENSE](LICENSE)).
+VitaSnap is released under the GPL-3.0 licence (see [LICENSE](LICENSE)).
+
+The photos and the demo video are mine, please don't reuse them.
+
+The on-screen text code in `third_party/` comes from the
+[VitaSDK samples](https://github.com/vitasdk/samples) (CC0), and its font from
+PSPSDK (BSD). This software is based in part on the work of the Independent JPEG
+Group. Full notices are in [third_party/NOTICES.md](third_party/NOTICES.md).
