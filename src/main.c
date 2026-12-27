@@ -829,7 +829,7 @@ static int on_my_network(const SceNetSockaddrIn *peer) {
 	return (peer->sin_addr.s_addr & my_mask) == (my_ip & my_mask);
 }
 
-#define VERSION_TEXT "0.9.19"
+#define VERSION_TEXT "0.9.20"
 
 // Two screen buffers: draw into the hidden one, then show it, so nothing flickers.
 static uint32_t *screens[2];

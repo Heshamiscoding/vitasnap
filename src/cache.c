@@ -13,9 +13,10 @@
 #define MAX_VIEW (2 * 1024 * 1024)
 #define MAX_STALE 1000
 
+// The leading number goes up when previews are made differently, so old ones are redone.
 uint64_t cache_key(const char *path, long long size, unsigned long long when) {
 	char text[320];
-	snprintf(text, sizeof(text), "%s|%lld|%llu", path, size, when);
+	snprintf(text, sizeof(text), "2|%s|%lld|%llu", path, size, when);
 	uint64_t h = 1469598103934665603ULL; // FNV-1a
 	for (const char *p = text; *p; p++) h = (h ^ (unsigned char)*p) * 1099511628211ULL;
 	return h;

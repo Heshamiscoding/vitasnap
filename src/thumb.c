@@ -7,6 +7,7 @@
 #include <png.h>
 #include <jpeglib.h>
 #include "thumb.h"
+#include "orient.h"
 
 #define MAX_PIXELS (4 * 1000 * 1000) // Vita screenshots are about half a million
 
@@ -146,6 +147,17 @@ int thumb_make(const unsigned char *data, size_t len, unsigned char **out, size_
 		}
 	}
 	free(rgb);
+
+	// a turned camera photo: the preview is a new file, so it has to be turned here
+	int turn = png ? 1 : orient_read(data, len);
+	if (turn != 1) {
+		unsigned char *turned = malloc((size_t)size * size * 3);
+		if (turned) {
+			orient_square(small, turned, size, turn);
+			free(small);
+			small = turned;
+		}
+	}
 
 	int ok = write_jpeg(small, size, size, 75, out, out_len);
 	free(small);

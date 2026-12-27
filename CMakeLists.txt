@@ -14,7 +14,7 @@ set(VITA_VERSION  "00.99")
 set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -std=gnu11 -Wall")
 include_directories(third_party)
 add_executable(${PROJECT_NAME} src/main.c src/qr.c
-  src/ui.c src/thumb.c src/video.c src/cache.c third_party/debugScreen.c)
+  src/ui.c src/thumb.c src/orient.c src/video.c src/cache.c third_party/debugScreen.c)
 target_link_libraries(${PROJECT_NAME} png z jpeg m SceRtc_stub
   SceSysmem_stub SceAvPlayer_stub
   SceDisplay_stub SceCtrl_stub SceNet_stub SceNetCtl_stub SceSysmodule_stub SceKernelThreadMgr_stub)
