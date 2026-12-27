@@ -18,9 +18,9 @@ No phone app, no cable, no account, and nothing goes through the internet.
 
 <div align="center">
 
-<a href="../../releases/latest/download/VitaSnap-demo.mp4"><img src="docs/video.png" alt="Play the 45-second demo video" width="760"></a>
+<a href="../../releases/latest/download/VitaSnap-demo.mp4"><img src="docs/video.png" alt="Play the 47-second demo video" width="760"></a>
 
-<sub>45 seconds, no sound</sub>
+<sub>47 seconds, with sound</sub>
 
 </div>
 
@@ -37,7 +37,7 @@ No phone app, no cable, no account, and nothing goes through the internet.
 ## What you get
 - A gallery sorted by date, with **All**, **Photos** and **Videos** tabs.
 - Video previews with their length.
-- A full view you can swipe through, with a **Save** button.
+- A full view you can swipe through, double-tap to zoom, with a **Save** button.
 - On a computer: **← →** to move between photos, **Esc** to close.
 - A QR code on the Vita screen, so your phone does not need the address typed.
 - A PIN on every sign-in. The page can look, but never change or delete anything.
